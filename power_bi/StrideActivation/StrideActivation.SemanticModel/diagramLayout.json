@@ -1,0 +1,38 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "name": "All tables",
+      "zoomValue": 100,
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "Stride Users",
+          "nodeLineageTag": "0909f1b4-6fe2-4803-a22e-2378f6236679",
+          "size": {
+            "height": 300,
+            "width": 234
+          }
+        },
+        {
+          "location": {
+            "x": 300,
+            "y": 0
+          },
+          "nodeIndex": "Funnel Stages",
+          "nodeLineageTag": "f4ef4bf3-8abe-4c7c-be20-90ad29b606fb",
+          "size": {
+            "height": 200,
+            "width": 234
+          }
+        }
+      ],
+      "ordinal": 0
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "StrideActivation"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6215053c-bcb8-4bea-bd82-3ee5b179930e"
+  }
+}
